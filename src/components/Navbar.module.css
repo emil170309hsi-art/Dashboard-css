@@ -1,0 +1,15 @@
+.navbar {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
